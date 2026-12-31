@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "npm ci --prefix mla-c01-exam",
-  "buildCommand": "npm run build --prefix mla-c01-exam",
+  "installCommand": "cd mla-c01-exam && npm install",
+  "buildCommand": "cd mla-c01-exam && npm run build",
   "outputDirectory": "mla-c01-exam/dist"
 }

@@ -18,6 +18,7 @@ in `scripts/build-questions.mjs`.
 
 ## Deploying to Vercel
 
-Import the repository and keep the Root Directory as the repository root. The
-`vercel.json` there builds this folder, and the build reads the exam JSON from
-the folders next to it.
+Import the repository. The Root Directory can be the repository root or this
+folder; each has its own `vercel.json`. With this folder, keep "Include files
+outside the root directory in the Build Step" enabled, because the build reads
+the exam JSON from the folders next to it.

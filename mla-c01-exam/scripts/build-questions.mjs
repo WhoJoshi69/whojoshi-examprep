@@ -324,6 +324,11 @@ for (const dir of readdirSync(source, { withFileTypes: true })) {
   }
 }
 
+// Fail the build rather than deploy an empty site.
+if (!catalog.length)
+  throw new Error(
+    `No exam data found in ${source}. On Vercel, enable "Include files outside the root directory in the Build Step".`
+  )
 if (new Set(catalog.map((e) => e.slug)).size !== catalog.length)
   throw new Error("Duplicate exam slugs")
 catalog.sort(
