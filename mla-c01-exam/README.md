@@ -15,3 +15,9 @@ to refresh both after the source data changes.
 Questions without gradable options (hotspot, drag and drop, simulations) are
 left out. The MLA-C01 hotspots are the exception: their answers are transcribed
 in `scripts/build-questions.mjs`.
+
+## Deploying to Vercel
+
+Import the repository and keep the Root Directory as the repository root. The
+`vercel.json` there builds this folder, and the build reads the exam JSON from
+the folders next to it.
