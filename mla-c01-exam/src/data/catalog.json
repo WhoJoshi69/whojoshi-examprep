@@ -1,0 +1,3229 @@
+[
+ {
+  "slug": "amazon-aws-certified-advanced-networking-specialty-ans-c01",
+  "provider": "AWS",
+  "name": "AWS Certified Advanced Networking - Specialty ANS-C01",
+  "questions": 271,
+  "skipped": 1,
+  "format": {
+   "questions": 65,
+   "minutes": 170,
+   "pass": 750
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-ai-practitioner-aif-c01",
+  "provider": "AWS",
+  "name": "AWS Certified AI Practitioner AIF-C01",
+  "questions": 149,
+  "skipped": 5,
+  "format": {
+   "questions": 65,
+   "minutes": 90,
+   "pass": 700
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-alexa-skill-builder-specialty",
+  "provider": "AWS",
+  "name": "AWS Certified Alexa Skill Builder - Specialty",
+  "questions": 58,
+  "skipped": 0
+ },
+ {
+  "slug": "amazon-aws-certified-big-data-specialty",
+  "provider": "AWS",
+  "name": "AWS Certified Big Data - Specialty",
+  "questions": 81,
+  "skipped": 4
+ },
+ {
+  "slug": "amazon-aws-certified-cloud-practitioner",
+  "provider": "AWS",
+  "name": "AWS Certified Cloud Practitioner",
+  "questions": 984,
+  "skipped": 4,
+  "format": {
+   "questions": 65,
+   "minutes": 90,
+   "pass": 700
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-cloud-practitioner-clf-c02",
+  "provider": "AWS",
+  "name": "AWS Certified Cloud Practitioner CLF-C02",
+  "questions": 717,
+  "skipped": 1,
+  "format": {
+   "questions": 65,
+   "minutes": 90,
+   "pass": 700
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-data-analytics-specialty",
+  "provider": "AWS",
+  "name": "AWS Certified Data Analytics - Specialty",
+  "questions": 164,
+  "skipped": 0
+ },
+ {
+  "slug": "amazon-aws-certified-data-engineer-associate-dea-c01",
+  "provider": "AWS",
+  "name": "AWS Certified Data Engineer - Associate DEA-C01",
+  "questions": 205,
+  "skipped": 2,
+  "format": {
+   "questions": 65,
+   "minutes": 130,
+   "pass": 720
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-database-specialty",
+  "provider": "AWS",
+  "name": "AWS Certified Database - Specialty",
+  "questions": 354,
+  "skipped": 5
+ },
+ {
+  "slug": "amazon-aws-certified-developer-associate-dva-c02",
+  "provider": "AWS",
+  "name": "AWS Certified Developer - Associate DVA-C02",
+  "questions": 542,
+  "skipped": 9,
+  "format": {
+   "questions": 65,
+   "minutes": 130,
+   "pass": 720
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-developer-associate",
+  "provider": "AWS",
+  "name": "AWS Certified Developer Associate",
+  "questions": 435,
+  "skipped": 8,
+  "format": {
+   "questions": 65,
+   "minutes": 130,
+   "pass": 720
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-devops-engineer-professional-dop-c02",
+  "provider": "AWS",
+  "name": "AWS Certified DevOps Engineer - Professional DOP-C02",
+  "questions": 350,
+  "skipped": 5,
+  "format": {
+   "questions": 75,
+   "minutes": 180,
+   "pass": 750
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-machine-learning-specialty",
+  "provider": "AWS",
+  "name": "AWS Certified Machine Learning - Specialty",
+  "questions": 367,
+  "skipped": 2,
+  "format": {
+   "questions": 65,
+   "minutes": 170,
+   "pass": 750
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-machine-learning-engineer-associate-mla-c01",
+  "provider": "AWS",
+  "name": "AWS Certified Machine Learning Engineer - Associate MLA-C01",
+  "questions": 106,
+  "skipped": 0,
+  "format": {
+   "questions": 65,
+   "minutes": 130,
+   "pass": 720
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-sap-on-aws-specialty-pas-c01",
+  "provider": "AWS",
+  "name": "AWS Certified SAP on AWS - Specialty PAS-C01",
+  "questions": 127,
+  "skipped": 3
+ },
+ {
+  "slug": "amazon-aws-certified-security-specialty",
+  "provider": "AWS",
+  "name": "AWS Certified Security - Specialty",
+  "questions": 381,
+  "skipped": 14
+ },
+ {
+  "slug": "amazon-aws-certified-security-specialty-scs-c02",
+  "provider": "AWS",
+  "name": "AWS Certified Security - Specialty SCS-C02",
+  "questions": 280,
+  "skipped": 8,
+  "format": {
+   "questions": 65,
+   "minutes": 170,
+   "pass": 750
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-solutions-architect-associate-saa-c03",
+  "provider": "AWS",
+  "name": "AWS Certified Solutions Architect - Associate SAA-C03",
+  "questions": 1017,
+  "skipped": 2,
+  "format": {
+   "questions": 65,
+   "minutes": 130,
+   "pass": 720
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-solutions-architect-professional",
+  "provider": "AWS",
+  "name": "AWS Certified Solutions Architect - Professional",
+  "questions": 1014,
+  "skipped": 5
+ },
+ {
+  "slug": "amazon-aws-certified-solutions-architect-professional-sap-c02",
+  "provider": "AWS",
+  "name": "AWS Certified Solutions Architect - Professional SAP-C02",
+  "questions": 528,
+  "skipped": 1,
+  "format": {
+   "questions": 75,
+   "minutes": 180,
+   "pass": 750
+  }
+ },
+ {
+  "slug": "amazon-aws-certified-sysops-administrator-associate",
+  "provider": "AWS",
+  "name": "AWS Certified SysOps Administrator - Associate",
+  "questions": 472,
+  "skipped": 5,
+  "format": {
+   "questions": 65,
+   "minutes": 130,
+   "pass": 720
+  }
+ },
+ {
+  "slug": "amazon-aws-devops-engineer-professional",
+  "provider": "AWS",
+  "name": "AWS DevOps Engineer Professional",
+  "questions": 205,
+  "skipped": 3
+ },
+ {
+  "slug": "amazon-aws-sysops",
+  "provider": "AWS",
+  "name": "AWS-SysOps",
+  "questions": 927,
+  "skipped": 1
+ },
+ {
+  "slug": "cisco-100-105",
+  "provider": "Cisco",
+  "name": "100-105",
+  "questions": 64,
+  "skipped": 23
+ },
+ {
+  "slug": "cisco-200-105",
+  "provider": "Cisco",
+  "name": "200-105",
+  "questions": 109,
+  "skipped": 59
+ },
+ {
+  "slug": "cisco-200-125",
+  "provider": "Cisco",
+  "name": "200-125",
+  "questions": 157,
+  "skipped": 52
+ },
+ {
+  "slug": "cisco-200-150",
+  "provider": "Cisco",
+  "name": "200-150",
+  "questions": 75,
+  "skipped": 1
+ },
+ {
+  "slug": "cisco-200-201",
+  "provider": "Cisco",
+  "name": "200-201",
+  "title": "CyberOps Associate",
+  "questions": 307,
+  "skipped": 15
+ },
+ {
+  "slug": "cisco-200-301",
+  "provider": "Cisco",
+  "name": "200-301",
+  "title": "CCNA",
+  "questions": 1194,
+  "skipped": 201
+ },
+ {
+  "slug": "cisco-200-310",
+  "provider": "Cisco",
+  "name": "200-310",
+  "questions": 42,
+  "skipped": 22
+ },
+ {
+  "slug": "cisco-200-355",
+  "provider": "Cisco",
+  "name": "200-355",
+  "questions": 134,
+  "skipped": 11
+ },
+ {
+  "slug": "cisco-200-901",
+  "provider": "Cisco",
+  "name": "200-901",
+  "title": "DevNet Associate",
+  "questions": 435,
+  "skipped": 123
+ },
+ {
+  "slug": "cisco-210-060",
+  "provider": "Cisco",
+  "name": "210-060",
+  "questions": 52,
+  "skipped": 66
+ },
+ {
+  "slug": "cisco-210-250",
+  "provider": "Cisco",
+  "name": "210-250",
+  "questions": 92,
+  "skipped": 11
+ },
+ {
+  "slug": "cisco-210-260",
+  "provider": "Cisco",
+  "name": "210-260",
+  "questions": 70,
+  "skipped": 64
+ },
+ {
+  "slug": "cisco-300-075",
+  "provider": "Cisco",
+  "name": "300-075",
+  "questions": 69,
+  "skipped": 20
+ },
+ {
+  "slug": "cisco-300-101",
+  "provider": "Cisco",
+  "name": "300-101",
+  "questions": 152,
+  "skipped": 285
+ },
+ {
+  "slug": "cisco-300-115",
+  "provider": "Cisco",
+  "name": "300-115",
+  "questions": 155,
+  "skipped": 69
+ },
+ {
+  "slug": "cisco-300-135",
+  "provider": "Cisco",
+  "name": "300-135",
+  "questions": 36,
+  "skipped": 32
+ },
+ {
+  "slug": "cisco-300-160",
+  "provider": "Cisco",
+  "name": "300-160",
+  "questions": 95,
+  "skipped": 2
+ },
+ {
+  "slug": "cisco-300-208",
+  "provider": "Cisco",
+  "name": "300-208",
+  "questions": 82,
+  "skipped": 0
+ },
+ {
+  "slug": "cisco-300-209",
+  "provider": "Cisco",
+  "name": "300-209",
+  "questions": 53,
+  "skipped": 2
+ },
+ {
+  "slug": "cisco-300-320",
+  "provider": "Cisco",
+  "name": "300-320",
+  "questions": 97,
+  "skipped": 15
+ },
+ {
+  "slug": "cisco-300-410",
+  "provider": "Cisco",
+  "name": "300-410",
+  "title": "CCNP Enterprise Routing (ENARSI)",
+  "questions": 546,
+  "skipped": 74
+ },
+ {
+  "slug": "cisco-300-415",
+  "provider": "Cisco",
+  "name": "300-415",
+  "questions": 317,
+  "skipped": 100
+ },
+ {
+  "slug": "cisco-300-420",
+  "provider": "Cisco",
+  "name": "300-420",
+  "questions": 279,
+  "skipped": 20
+ },
+ {
+  "slug": "cisco-300-425",
+  "provider": "Cisco",
+  "name": "300-425",
+  "questions": 213,
+  "skipped": 3
+ },
+ {
+  "slug": "cisco-300-430",
+  "provider": "Cisco",
+  "name": "300-430",
+  "questions": 279,
+  "skipped": 3
+ },
+ {
+  "slug": "cisco-300-435",
+  "provider": "Cisco",
+  "name": "300-435",
+  "questions": 79,
+  "skipped": 26
+ },
+ {
+  "slug": "cisco-300-510",
+  "provider": "Cisco",
+  "name": "300-510",
+  "questions": 98,
+  "skipped": 13
+ },
+ {
+  "slug": "cisco-300-610",
+  "provider": "Cisco",
+  "name": "300-610",
+  "questions": 164,
+  "skipped": 13
+ },
+ {
+  "slug": "cisco-300-615",
+  "provider": "Cisco",
+  "name": "300-615",
+  "questions": 86,
+  "skipped": 2
+ },
+ {
+  "slug": "cisco-300-620",
+  "provider": "Cisco",
+  "name": "300-620",
+  "questions": 299,
+  "skipped": 12
+ },
+ {
+  "slug": "cisco-300-630",
+  "provider": "Cisco",
+  "name": "300-630",
+  "questions": 98,
+  "skipped": 9
+ },
+ {
+  "slug": "cisco-300-710",
+  "provider": "Cisco",
+  "name": "300-710",
+  "questions": 301,
+  "skipped": 5
+ },
+ {
+  "slug": "cisco-300-715",
+  "provider": "Cisco",
+  "name": "300-715",
+  "questions": 292,
+  "skipped": 8
+ },
+ {
+  "slug": "cisco-300-720",
+  "provider": "Cisco",
+  "name": "300-720",
+  "questions": 134,
+  "skipped": 7
+ },
+ {
+  "slug": "cisco-300-730",
+  "provider": "Cisco",
+  "name": "300-730",
+  "questions": 177,
+  "skipped": 9
+ },
+ {
+  "slug": "cisco-300-735",
+  "provider": "Cisco",
+  "name": "300-735",
+  "questions": 38,
+  "skipped": 18
+ },
+ {
+  "slug": "cisco-300-810",
+  "provider": "Cisco",
+  "name": "300-810",
+  "questions": 167,
+  "skipped": 10
+ },
+ {
+  "slug": "cisco-300-815",
+  "provider": "Cisco",
+  "name": "300-815",
+  "questions": 182,
+  "skipped": 8
+ },
+ {
+  "slug": "cisco-300-820",
+  "provider": "Cisco",
+  "name": "300-820",
+  "questions": 178,
+  "skipped": 3
+ },
+ {
+  "slug": "cisco-300-910",
+  "provider": "Cisco",
+  "name": "300-910",
+  "questions": 91,
+  "skipped": 22
+ },
+ {
+  "slug": "cisco-350-201",
+  "provider": "Cisco",
+  "name": "350-201",
+  "questions": 123,
+  "skipped": 14
+ },
+ {
+  "slug": "cisco-350-401",
+  "provider": "Cisco",
+  "name": "350-401",
+  "title": "CCNP Enterprise Core (ENCOR)",
+  "questions": 908,
+  "skipped": 158
+ },
+ {
+  "slug": "cisco-350-501",
+  "provider": "Cisco",
+  "name": "350-501",
+  "title": "CCNP Service Provider Core (SPCOR)",
+  "questions": 320,
+  "skipped": 50
+ },
+ {
+  "slug": "cisco-350-601",
+  "provider": "Cisco",
+  "name": "350-601",
+  "title": "CCNP Data Center Core (DCCOR)",
+  "questions": 437,
+  "skipped": 84
+ },
+ {
+  "slug": "cisco-350-701",
+  "provider": "Cisco",
+  "name": "350-701",
+  "title": "CCNP Security Core (SCOR)",
+  "questions": 615,
+  "skipped": 32
+ },
+ {
+  "slug": "cisco-350-801",
+  "provider": "Cisco",
+  "name": "350-801",
+  "title": "CCNP Collaboration Core (CLCOR)",
+  "questions": 431,
+  "skipped": 15
+ },
+ {
+  "slug": "cisco-350-901",
+  "provider": "Cisco",
+  "name": "350-901",
+  "title": "DevNet Professional Core (DEVCOR)",
+  "questions": 248,
+  "skipped": 135
+ },
+ {
+  "slug": "cisco-352-001",
+  "provider": "Cisco",
+  "name": "352-001",
+  "questions": 51,
+  "skipped": 4
+ },
+ {
+  "slug": "cisco-400-007",
+  "provider": "Cisco",
+  "name": "400-007",
+  "questions": 249,
+  "skipped": 12
+ },
+ {
+  "slug": "cisco-400-151",
+  "provider": "Cisco",
+  "name": "400-151",
+  "questions": 80,
+  "skipped": 24
+ },
+ {
+  "slug": "cisco-500-220",
+  "provider": "Cisco",
+  "name": "500-220",
+  "questions": 66,
+  "skipped": 6
+ },
+ {
+  "slug": "cisco-700-150",
+  "provider": "Cisco",
+  "name": "700-150",
+  "questions": 60,
+  "skipped": 0
+ },
+ {
+  "slug": "cisco-700-765",
+  "provider": "Cisco",
+  "name": "700-765",
+  "questions": 62,
+  "skipped": 0
+ },
+ {
+  "slug": "cisco-820-605",
+  "provider": "Cisco",
+  "name": "820-605",
+  "questions": 97,
+  "skipped": 3
+ },
+ {
+  "slug": "comptia-220-1001",
+  "provider": "CompTIA",
+  "name": "220-1001",
+  "title": "A+ Core 1",
+  "questions": 412,
+  "skipped": 9
+ },
+ {
+  "slug": "comptia-220-1002",
+  "provider": "CompTIA",
+  "name": "220-1002",
+  "title": "A+ Core 2",
+  "questions": 468,
+  "skipped": 4
+ },
+ {
+  "slug": "comptia-220-1101",
+  "provider": "CompTIA",
+  "name": "220-1101",
+  "title": "A+ Core 1",
+  "questions": 619,
+  "skipped": 6
+ },
+ {
+  "slug": "comptia-220-1102",
+  "provider": "CompTIA",
+  "name": "220-1102",
+  "title": "A+ Core 2",
+  "questions": 660,
+  "skipped": 8
+ },
+ {
+  "slug": "comptia-220-901",
+  "provider": "CompTIA",
+  "name": "220-901",
+  "questions": 62,
+  "skipped": 2
+ },
+ {
+  "slug": "comptia-cas-003",
+  "provider": "CompTIA",
+  "name": "CAS-003",
+  "title": "CASP+",
+  "questions": 375,
+  "skipped": 15
+ },
+ {
+  "slug": "comptia-cas-004",
+  "provider": "CompTIA",
+  "name": "CAS-004",
+  "title": "CASP+",
+  "questions": 632,
+  "skipped": 10
+ },
+ {
+  "slug": "comptia-clo-002",
+  "provider": "CompTIA",
+  "name": "CLO-002",
+  "questions": 95,
+  "skipped": 0
+ },
+ {
+  "slug": "comptia-cs0-001",
+  "provider": "CompTIA",
+  "name": "CS0-001",
+  "title": "CySA+",
+  "questions": 266,
+  "skipped": 11
+ },
+ {
+  "slug": "comptia-cs0-002",
+  "provider": "CompTIA",
+  "name": "CS0-002",
+  "title": "CySA+",
+  "questions": 413,
+  "skipped": 9
+ },
+ {
+  "slug": "comptia-cs0-003",
+  "provider": "CompTIA",
+  "name": "CS0-003",
+  "title": "CySA+",
+  "questions": 377,
+  "skipped": 7
+ },
+ {
+  "slug": "comptia-cv0-002",
+  "provider": "CompTIA",
+  "name": "CV0-002",
+  "title": "Cloud+",
+  "questions": 182,
+  "skipped": 1
+ },
+ {
+  "slug": "comptia-cv0-003",
+  "provider": "CompTIA",
+  "name": "CV0-003",
+  "title": "Cloud+",
+  "questions": 371,
+  "skipped": 4
+ },
+ {
+  "slug": "comptia-cv1-003",
+  "provider": "CompTIA",
+  "name": "CV1-003",
+  "questions": 64,
+  "skipped": 2
+ },
+ {
+  "slug": "comptia-da0-001",
+  "provider": "CompTIA",
+  "name": "DA0-001",
+  "title": "Data+",
+  "questions": 217,
+  "skipped": 2
+ },
+ {
+  "slug": "comptia-fc0-u61",
+  "provider": "CompTIA",
+  "name": "FC0-U61",
+  "title": "IT Fundamentals",
+  "questions": 311,
+  "skipped": 0
+ },
+ {
+  "slug": "comptia-lx0-103",
+  "provider": "CompTIA",
+  "name": "LX0-103",
+  "questions": 85,
+  "skipped": 10
+ },
+ {
+  "slug": "comptia-lx0-104",
+  "provider": "CompTIA",
+  "name": "LX0-104",
+  "questions": 77,
+  "skipped": 22
+ },
+ {
+  "slug": "comptia-n10-006",
+  "provider": "CompTIA",
+  "name": "N10-006",
+  "title": "Network+",
+  "questions": 90,
+  "skipped": 19
+ },
+ {
+  "slug": "comptia-n10-007",
+  "provider": "CompTIA",
+  "name": "N10-007",
+  "title": "Network+",
+  "questions": 695,
+  "skipped": 6
+ },
+ {
+  "slug": "comptia-n10-008",
+  "provider": "CompTIA",
+  "name": "N10-008",
+  "title": "Network+",
+  "questions": 866,
+  "skipped": 11
+ },
+ {
+  "slug": "comptia-n10-009",
+  "provider": "CompTIA",
+  "name": "N10-009",
+  "title": "Network+",
+  "questions": 265,
+  "skipped": 6
+ },
+ {
+  "slug": "comptia-pk0-004",
+  "provider": "CompTIA",
+  "name": "PK0-004",
+  "title": "Project+",
+  "questions": 586,
+  "skipped": 2
+ },
+ {
+  "slug": "comptia-pk0-005",
+  "provider": "CompTIA",
+  "name": "PK0-005",
+  "title": "Project+",
+  "questions": 186,
+  "skipped": 2
+ },
+ {
+  "slug": "comptia-pt0-001",
+  "provider": "CompTIA",
+  "name": "PT0-001",
+  "title": "PenTest+",
+  "questions": 189,
+  "skipped": 7
+ },
+ {
+  "slug": "comptia-pt0-002",
+  "provider": "CompTIA",
+  "name": "PT0-002",
+  "title": "PenTest+",
+  "questions": 432,
+  "skipped": 13
+ },
+ {
+  "slug": "comptia-pt1-002",
+  "provider": "CompTIA",
+  "name": "PT1-002",
+  "questions": 106,
+  "skipped": 4
+ },
+ {
+  "slug": "comptia-sk0-004",
+  "provider": "CompTIA",
+  "name": "SK0-004",
+  "title": "Server+",
+  "questions": 75,
+  "skipped": 1
+ },
+ {
+  "slug": "comptia-sk0-005",
+  "provider": "CompTIA",
+  "name": "SK0-005",
+  "title": "Server+",
+  "questions": 344,
+  "skipped": 5
+ },
+ {
+  "slug": "comptia-sy0-501",
+  "provider": "CompTIA",
+  "name": "SY0-501",
+  "title": "Security+",
+  "questions": 1021,
+  "skipped": 22
+ },
+ {
+  "slug": "comptia-sy0-601",
+  "provider": "CompTIA",
+  "name": "SY0-601",
+  "title": "Security+",
+  "questions": 846,
+  "skipped": 14
+ },
+ {
+  "slug": "comptia-sy0-701",
+  "provider": "CompTIA",
+  "name": "SY0-701",
+  "title": "Security+",
+  "questions": 574,
+  "skipped": 7
+ },
+ {
+  "slug": "comptia-tk0-201",
+  "provider": "CompTIA",
+  "name": "TK0-201",
+  "questions": 90,
+  "skipped": 0
+ },
+ {
+  "slug": "comptia-xk0-004",
+  "provider": "CompTIA",
+  "name": "XK0-004",
+  "title": "Linux+",
+  "questions": 311,
+  "skipped": 11
+ },
+ {
+  "slug": "comptia-xk0-005",
+  "provider": "CompTIA",
+  "name": "XK0-005",
+  "title": "Linux+",
+  "questions": 257,
+  "skipped": 9
+ },
+ {
+  "slug": "crowdstrike-ccfa",
+  "provider": "CrowdStrike",
+  "name": "CCFA",
+  "questions": 166,
+  "skipped": 0
+ },
+ {
+  "slug": "crowdstrike-ccfh-202",
+  "provider": "CrowdStrike",
+  "name": "CCFH-202",
+  "questions": 88,
+  "skipped": 0
+ },
+ {
+  "slug": "crowdstrike-ccfr-201",
+  "provider": "CrowdStrike",
+  "name": "CCFR-201",
+  "questions": 60,
+  "skipped": 0
+ },
+ {
+  "slug": "csa-ccsk",
+  "provider": "CSA",
+  "name": "CCSK",
+  "questions": 207,
+  "skipped": 0
+ },
+ {
+  "slug": "databricks-certified-associate-developer-for-apache-spark",
+  "provider": "Databricks",
+  "name": "Certified Associate Developer for Apache Spark",
+  "questions": 185,
+  "skipped": 0
+ },
+ {
+  "slug": "databricks-certified-data-engineer-associate",
+  "provider": "Databricks",
+  "name": "Certified Data Engineer Associate",
+  "questions": 154,
+  "skipped": 15
+ },
+ {
+  "slug": "databricks-certified-data-engineer-professional",
+  "provider": "Databricks",
+  "name": "Certified Data Engineer Professional",
+  "questions": 195,
+  "skipped": 5
+ },
+ {
+  "slug": "databricks-certified-machine-learning-professional",
+  "provider": "Databricks",
+  "name": "Certified Machine Learning Professional",
+  "questions": 53,
+  "skipped": 7
+ },
+ {
+  "slug": "eccouncil-212-82",
+  "provider": "EC-Council",
+  "name": "212-82",
+  "questions": 52,
+  "skipped": 1
+ },
+ {
+  "slug": "eccouncil-212-89",
+  "provider": "EC-Council",
+  "name": "212-89",
+  "questions": 86,
+  "skipped": 0
+ },
+ {
+  "slug": "eccouncil-312-38",
+  "provider": "EC-Council",
+  "name": "312-38",
+  "questions": 184,
+  "skipped": 4
+ },
+ {
+  "slug": "eccouncil-312-39",
+  "provider": "EC-Council",
+  "name": "312-39",
+  "questions": 96,
+  "skipped": 0
+ },
+ {
+  "slug": "eccouncil-312-49",
+  "provider": "EC-Council",
+  "name": "312-49",
+  "questions": 150,
+  "skipped": 0
+ },
+ {
+  "slug": "eccouncil-312-49v10",
+  "provider": "EC-Council",
+  "name": "312-49v10",
+  "questions": 608,
+  "skipped": 1
+ },
+ {
+  "slug": "eccouncil-312-50",
+  "provider": "EC-Council",
+  "name": "312-50",
+  "title": "Certified Ethical Hacker (CEH)",
+  "questions": 201,
+  "skipped": 3
+ },
+ {
+  "slug": "eccouncil-312-50v10",
+  "provider": "EC-Council",
+  "name": "312-50v10",
+  "title": "Certified Ethical Hacker (CEH)",
+  "questions": 203,
+  "skipped": 0
+ },
+ {
+  "slug": "eccouncil-312-50v11",
+  "provider": "EC-Council",
+  "name": "312-50v11",
+  "title": "Certified Ethical Hacker (CEH)",
+  "questions": 400,
+  "skipped": 0
+ },
+ {
+  "slug": "eccouncil-312-50v12",
+  "provider": "EC-Council",
+  "name": "312-50v12",
+  "title": "Certified Ethical Hacker (CEH)",
+  "questions": 313,
+  "skipped": 0
+ },
+ {
+  "slug": "eccouncil-312-50v13",
+  "provider": "EC-Council",
+  "name": "312-50v13",
+  "title": "Certified Ethical Hacker (CEH)",
+  "questions": 192,
+  "skipped": 0
+ },
+ {
+  "slug": "eccouncil-312-85",
+  "provider": "EC-Council",
+  "name": "312-85",
+  "questions": 63,
+  "skipped": 1
+ },
+ {
+  "slug": "eccouncil-712-50",
+  "provider": "EC-Council",
+  "name": "712-50",
+  "questions": 182,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-fcp-fgt-ad-74",
+  "provider": "Fortinet",
+  "name": "FCP_FGT_AD-7.4",
+  "questions": 89,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-fcp-fmg-ad-74",
+  "provider": "Fortinet",
+  "name": "FCP_FMG_AD-7.4",
+  "questions": 60,
+  "skipped": 1
+ },
+ {
+  "slug": "fortinet-nse4-fgt-60",
+  "provider": "Fortinet",
+  "name": "NSE4_FGT-6.0",
+  "questions": 126,
+  "skipped": 1
+ },
+ {
+  "slug": "fortinet-nse4-fgt-62",
+  "provider": "Fortinet",
+  "name": "NSE4_FGT-6.2",
+  "questions": 119,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse4-fgt-64",
+  "provider": "Fortinet",
+  "name": "NSE4_FGT-6.4",
+  "questions": 119,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse4-fgt-70",
+  "provider": "Fortinet",
+  "name": "NSE4_FGT-7.0",
+  "questions": 106,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse4-fgt-72",
+  "provider": "Fortinet",
+  "name": "NSE4_FGT-7.2",
+  "questions": 104,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse4-54",
+  "provider": "Fortinet",
+  "name": "NSE4-5.4",
+  "questions": 62,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse5-fmg-72",
+  "provider": "Fortinet",
+  "name": "NSE5_FMG-7.2",
+  "questions": 63,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse7",
+  "provider": "Fortinet",
+  "name": "NSE7",
+  "questions": 70,
+  "skipped": 1
+ },
+ {
+  "slug": "fortinet-nse7-efw-70",
+  "provider": "Fortinet",
+  "name": "NSE7_EFW-7.0",
+  "questions": 59,
+  "skipped": 1
+ },
+ {
+  "slug": "fortinet-nse7-efw-72",
+  "provider": "Fortinet",
+  "name": "NSE7_EFW-7.2",
+  "questions": 76,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse7-led-70",
+  "provider": "Fortinet",
+  "name": "NSE7_LED-7.0",
+  "questions": 51,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse7-nst-72",
+  "provider": "Fortinet",
+  "name": "NSE7_NST-7.2",
+  "questions": 68,
+  "skipped": 1
+ },
+ {
+  "slug": "fortinet-nse7-sdw-64",
+  "provider": "Fortinet",
+  "name": "NSE7_SDW-6.4",
+  "questions": 81,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse7-sdw-70",
+  "provider": "Fortinet",
+  "name": "NSE7_SDW-7.0",
+  "questions": 62,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse7-sdw-72",
+  "provider": "Fortinet",
+  "name": "NSE7_SDW-7.2",
+  "questions": 70,
+  "skipped": 0
+ },
+ {
+  "slug": "fortinet-nse8-811",
+  "provider": "Fortinet",
+  "name": "NSE8_811",
+  "questions": 52,
+  "skipped": 1
+ },
+ {
+  "slug": "fortinet-nse8-812",
+  "provider": "Fortinet",
+  "name": "NSE8_812",
+  "questions": 59,
+  "skipped": 10
+ },
+ {
+  "slug": "google-associate-cloud-engineer",
+  "provider": "Google Cloud",
+  "name": "Associate Cloud Engineer",
+  "questions": 284,
+  "skipped": 1
+ },
+ {
+  "slug": "google-associate-data-practitioner",
+  "provider": "Google Cloud",
+  "name": "Associate Data Practitioner",
+  "questions": 72,
+  "skipped": 0
+ },
+ {
+  "slug": "google-cloud-digital-leader",
+  "provider": "Google Cloud",
+  "name": "Cloud Digital Leader",
+  "questions": 287,
+  "skipped": 0
+ },
+ {
+  "slug": "google-professional-cloud-architect",
+  "provider": "Google Cloud",
+  "name": "Professional Cloud Architect",
+  "questions": 277,
+  "skipped": 2
+ },
+ {
+  "slug": "google-professional-cloud-database-engineer",
+  "provider": "Google Cloud",
+  "name": "Professional Cloud Database Engineer",
+  "questions": 132,
+  "skipped": 0
+ },
+ {
+  "slug": "google-professional-cloud-developer",
+  "provider": "Google Cloud",
+  "name": "Professional Cloud Developer",
+  "questions": 335,
+  "skipped": 3
+ },
+ {
+  "slug": "google-professional-cloud-devops-engineer",
+  "provider": "Google Cloud",
+  "name": "Professional Cloud DevOps Engineer",
+  "questions": 195,
+  "skipped": 1
+ },
+ {
+  "slug": "google-professional-cloud-network-engineer",
+  "provider": "Google Cloud",
+  "name": "Professional Cloud Network Engineer",
+  "questions": 227,
+  "skipped": 1
+ },
+ {
+  "slug": "google-professional-cloud-security-engineer",
+  "provider": "Google Cloud",
+  "name": "Professional Cloud Security Engineer",
+  "questions": 318,
+  "skipped": 3
+ },
+ {
+  "slug": "google-professional-collaboration-engineer",
+  "provider": "Google Cloud",
+  "name": "Professional Collaboration Engineer",
+  "questions": 78,
+  "skipped": 0
+ },
+ {
+  "slug": "google-professional-data-engineer",
+  "provider": "Google Cloud",
+  "name": "Professional Data Engineer",
+  "questions": 314,
+  "skipped": 5
+ },
+ {
+  "slug": "google-professional-google-workspace-administrator",
+  "provider": "Google Cloud",
+  "name": "Professional Google Workspace Administrator",
+  "questions": 151,
+  "skipped": 0
+ },
+ {
+  "slug": "google-professional-machine-learning-engineer",
+  "provider": "Google Cloud",
+  "name": "Professional Machine Learning Engineer",
+  "questions": 302,
+  "skipped": 2
+ },
+ {
+  "slug": "hashicorp-terraform-associate",
+  "provider": "HashiCorp",
+  "name": "Terraform Associate",
+  "questions": 331,
+  "skipped": 16
+ },
+ {
+  "slug": "hashicorp-vault-associate-002",
+  "provider": "HashiCorp",
+  "name": "Vault Associate 002",
+  "questions": 87,
+  "skipped": 6
+ },
+ {
+  "slug": "isaca-ccak",
+  "provider": "ISACA",
+  "name": "CCAK",
+  "questions": 258,
+  "skipped": 0
+ },
+ {
+  "slug": "isaca-cdpse",
+  "provider": "ISACA",
+  "name": "CDPSE",
+  "questions": 229,
+  "skipped": 0
+ },
+ {
+  "slug": "isaca-cgeit",
+  "provider": "ISACA",
+  "name": "CGEIT",
+  "questions": 362,
+  "skipped": 0
+ },
+ {
+  "slug": "isaca-cisa",
+  "provider": "ISACA",
+  "name": "CISA",
+  "questions": 1441,
+  "skipped": 0
+ },
+ {
+  "slug": "isaca-cism",
+  "provider": "ISACA",
+  "name": "CISM",
+  "questions": 1247,
+  "skipped": 0
+ },
+ {
+  "slug": "isaca-cobit-2019",
+  "provider": "ISACA",
+  "name": "COBIT 2019",
+  "questions": 123,
+  "skipped": 1
+ },
+ {
+  "slug": "isaca-cobit-5",
+  "provider": "ISACA",
+  "name": "COBIT 5",
+  "questions": 82,
+  "skipped": 0
+ },
+ {
+  "slug": "isaca-crisc",
+  "provider": "ISACA",
+  "name": "CRISC",
+  "questions": 1421,
+  "skipped": 1
+ },
+ {
+  "slug": "isc-ccsp",
+  "provider": "ISC2",
+  "name": "CCSP",
+  "questions": 511,
+  "skipped": 0
+ },
+ {
+  "slug": "isc-cissp",
+  "provider": "ISC2",
+  "name": "CISSP",
+  "questions": 115,
+  "skipped": 0
+ },
+ {
+  "slug": "isc-cissp-issap",
+  "provider": "ISC2",
+  "name": "CISSP-ISSAP",
+  "questions": 108,
+  "skipped": 0
+ },
+ {
+  "slug": "isc-cissp-issmp",
+  "provider": "ISC2",
+  "name": "CISSP-ISSMP",
+  "questions": 68,
+  "skipped": 2
+ },
+ {
+  "slug": "isc-csslp",
+  "provider": "ISC2",
+  "name": "CSSLP",
+  "questions": 171,
+  "skipped": 2
+ },
+ {
+  "slug": "isc-sscp",
+  "provider": "ISC2",
+  "name": "SSCP",
+  "questions": 160,
+  "skipped": 1
+ },
+ {
+  "slug": "itil-itilfnd-v4",
+  "provider": "ITIL",
+  "name": "ITILFND V4",
+  "questions": 356,
+  "skipped": 0
+ },
+ {
+  "slug": "linux-foundation-kcna",
+  "provider": "Linux Foundation",
+  "name": "KCNA",
+  "title": "Kubernetes and Cloud Native Associate",
+  "questions": 138,
+  "skipped": 0
+ },
+ {
+  "slug": "linux-foundation-lfcs",
+  "provider": "Linux Foundation",
+  "name": "LFCS",
+  "questions": 125,
+  "skipped": 15
+ },
+ {
+  "slug": "microsoft-70-410",
+  "provider": "Microsoft",
+  "name": "70-410",
+  "questions": 29,
+  "skipped": 22
+ },
+ {
+  "slug": "microsoft-70-413",
+  "provider": "Microsoft",
+  "name": "70-413",
+  "questions": 44,
+  "skipped": 13
+ },
+ {
+  "slug": "microsoft-ai-100",
+  "provider": "Microsoft",
+  "name": "AI-100",
+  "questions": 164,
+  "skipped": 42
+ },
+ {
+  "slug": "microsoft-ai-102",
+  "provider": "Microsoft",
+  "name": "AI-102",
+  "title": "Azure AI Engineer",
+  "questions": 178,
+  "skipped": 151
+ },
+ {
+  "slug": "microsoft-ai-900",
+  "provider": "Microsoft",
+  "name": "AI-900",
+  "title": "Azure AI Fundamentals",
+  "questions": 128,
+  "skipped": 118
+ },
+ {
+  "slug": "microsoft-az-100",
+  "provider": "Microsoft",
+  "name": "AZ-100",
+  "questions": 46,
+  "skipped": 40
+ },
+ {
+  "slug": "microsoft-az-103",
+  "provider": "Microsoft",
+  "name": "AZ-103",
+  "questions": 126,
+  "skipped": 139
+ },
+ {
+  "slug": "microsoft-az-104",
+  "provider": "Microsoft",
+  "name": "AZ-104",
+  "title": "Azure Administrator",
+  "questions": 391,
+  "skipped": 210
+ },
+ {
+  "slug": "microsoft-az-120",
+  "provider": "Microsoft",
+  "name": "AZ-120",
+  "questions": 132,
+  "skipped": 102
+ },
+ {
+  "slug": "microsoft-az-140",
+  "provider": "Microsoft",
+  "name": "AZ-140",
+  "questions": 185,
+  "skipped": 104
+ },
+ {
+  "slug": "microsoft-az-203",
+  "provider": "Microsoft",
+  "name": "AZ-203",
+  "questions": 63,
+  "skipped": 76
+ },
+ {
+  "slug": "microsoft-az-204",
+  "provider": "Microsoft",
+  "name": "AZ-204",
+  "title": "Azure Developer",
+  "questions": 217,
+  "skipped": 230
+ },
+ {
+  "slug": "microsoft-az-220",
+  "provider": "Microsoft",
+  "name": "AZ-220",
+  "questions": 114,
+  "skipped": 55
+ },
+ {
+  "slug": "microsoft-az-300",
+  "provider": "Microsoft",
+  "name": "AZ-300",
+  "questions": 140,
+  "skipped": 101
+ },
+ {
+  "slug": "microsoft-az-301",
+  "provider": "Microsoft",
+  "name": "AZ-301",
+  "questions": 161,
+  "skipped": 71
+ },
+ {
+  "slug": "microsoft-az-303",
+  "provider": "Microsoft",
+  "name": "AZ-303",
+  "questions": 198,
+  "skipped": 131
+ },
+ {
+  "slug": "microsoft-az-304",
+  "provider": "Microsoft",
+  "name": "AZ-304",
+  "questions": 167,
+  "skipped": 70
+ },
+ {
+  "slug": "microsoft-az-305",
+  "provider": "Microsoft",
+  "name": "AZ-305",
+  "title": "Azure Solutions Architect",
+  "questions": 180,
+  "skipped": 101
+ },
+ {
+  "slug": "microsoft-az-400",
+  "provider": "Microsoft",
+  "name": "AZ-400",
+  "title": "DevOps Engineer Expert",
+  "questions": 358,
+  "skipped": 200
+ },
+ {
+  "slug": "microsoft-az-500",
+  "provider": "Microsoft",
+  "name": "AZ-500",
+  "title": "Azure Security Engineer",
+  "questions": 270,
+  "skipped": 235
+ },
+ {
+  "slug": "microsoft-az-600",
+  "provider": "Microsoft",
+  "name": "AZ-600",
+  "questions": 33,
+  "skipped": 21
+ },
+ {
+  "slug": "microsoft-az-700",
+  "provider": "Microsoft",
+  "name": "AZ-700",
+  "title": "Azure Network Engineer",
+  "questions": 161,
+  "skipped": 185
+ },
+ {
+  "slug": "microsoft-az-720",
+  "provider": "Microsoft",
+  "name": "AZ-720",
+  "questions": 51,
+  "skipped": 26
+ },
+ {
+  "slug": "microsoft-az-800",
+  "provider": "Microsoft",
+  "name": "AZ-800",
+  "questions": 124,
+  "skipped": 125
+ },
+ {
+  "slug": "microsoft-az-801",
+  "provider": "Microsoft",
+  "name": "AZ-801",
+  "questions": 97,
+  "skipped": 71
+ },
+ {
+  "slug": "microsoft-az-900",
+  "provider": "Microsoft",
+  "name": "AZ-900",
+  "title": "Azure Fundamentals",
+  "questions": 209,
+  "skipped": 261
+ },
+ {
+  "slug": "microsoft-da-100",
+  "provider": "Microsoft",
+  "name": "DA-100",
+  "questions": 66,
+  "skipped": 28
+ },
+ {
+  "slug": "microsoft-dp-100",
+  "provider": "Microsoft",
+  "name": "DP-100",
+  "title": "Azure Data Scientist",
+  "questions": 311,
+  "skipped": 201
+ },
+ {
+  "slug": "microsoft-dp-200",
+  "provider": "Microsoft",
+  "name": "DP-200",
+  "questions": 137,
+  "skipped": 91
+ },
+ {
+  "slug": "microsoft-dp-201",
+  "provider": "Microsoft",
+  "name": "DP-201",
+  "questions": 147,
+  "skipped": 59
+ },
+ {
+  "slug": "microsoft-dp-203",
+  "provider": "Microsoft",
+  "name": "DP-203",
+  "title": "Azure Data Engineer",
+  "questions": 237,
+  "skipped": 147
+ },
+ {
+  "slug": "microsoft-dp-300",
+  "provider": "Microsoft",
+  "name": "DP-300",
+  "title": "Azure Database Administrator",
+  "questions": 222,
+  "skipped": 138
+ },
+ {
+  "slug": "microsoft-dp-420",
+  "provider": "Microsoft",
+  "name": "DP-420",
+  "questions": 89,
+  "skipped": 58
+ },
+ {
+  "slug": "microsoft-dp-500",
+  "provider": "Microsoft",
+  "name": "DP-500",
+  "questions": 127,
+  "skipped": 56
+ },
+ {
+  "slug": "microsoft-dp-600",
+  "provider": "Microsoft",
+  "name": "DP-600",
+  "title": "Fabric Analytics Engineer",
+  "questions": 113,
+  "skipped": 66
+ },
+ {
+  "slug": "microsoft-dp-700",
+  "provider": "Microsoft",
+  "name": "DP-700",
+  "title": "Fabric Data Engineer",
+  "questions": 68,
+  "skipped": 29
+ },
+ {
+  "slug": "microsoft-dp-900",
+  "provider": "Microsoft",
+  "name": "DP-900",
+  "title": "Azure Data Fundamentals",
+  "questions": 128,
+  "skipped": 162
+ },
+ {
+  "slug": "microsoft-mb-200",
+  "provider": "Microsoft",
+  "name": "MB-200",
+  "questions": 87,
+  "skipped": 39
+ },
+ {
+  "slug": "microsoft-mb-210",
+  "provider": "Microsoft",
+  "name": "MB-210",
+  "questions": 200,
+  "skipped": 167
+ },
+ {
+  "slug": "microsoft-mb-220",
+  "provider": "Microsoft",
+  "name": "MB-220",
+  "questions": 158,
+  "skipped": 72
+ },
+ {
+  "slug": "microsoft-mb-230",
+  "provider": "Microsoft",
+  "name": "MB-230",
+  "questions": 179,
+  "skipped": 137
+ },
+ {
+  "slug": "microsoft-mb-240",
+  "provider": "Microsoft",
+  "name": "MB-240",
+  "questions": 163,
+  "skipped": 65
+ },
+ {
+  "slug": "microsoft-mb-260",
+  "provider": "Microsoft",
+  "name": "MB-260",
+  "questions": 83,
+  "skipped": 9
+ },
+ {
+  "slug": "microsoft-mb-300",
+  "provider": "Microsoft",
+  "name": "MB-300",
+  "questions": 228,
+  "skipped": 183
+ },
+ {
+  "slug": "microsoft-mb-310",
+  "provider": "Microsoft",
+  "name": "MB-310",
+  "questions": 174,
+  "skipped": 126
+ },
+ {
+  "slug": "microsoft-mb-320",
+  "provider": "Microsoft",
+  "name": "MB-320",
+  "questions": 75,
+  "skipped": 67
+ },
+ {
+  "slug": "microsoft-mb-330",
+  "provider": "Microsoft",
+  "name": "MB-330",
+  "questions": 227,
+  "skipped": 171
+ },
+ {
+  "slug": "microsoft-mb-335",
+  "provider": "Microsoft",
+  "name": "MB-335",
+  "questions": 81,
+  "skipped": 72
+ },
+ {
+  "slug": "microsoft-mb-400",
+  "provider": "Microsoft",
+  "name": "MB-400",
+  "questions": 30,
+  "skipped": 31
+ },
+ {
+  "slug": "microsoft-mb-500",
+  "provider": "Microsoft",
+  "name": "MB-500",
+  "questions": 149,
+  "skipped": 116
+ },
+ {
+  "slug": "microsoft-mb-600",
+  "provider": "Microsoft",
+  "name": "MB-600",
+  "questions": 33,
+  "skipped": 23
+ },
+ {
+  "slug": "microsoft-mb-700",
+  "provider": "Microsoft",
+  "name": "MB-700",
+  "questions": 120,
+  "skipped": 72
+ },
+ {
+  "slug": "microsoft-mb-800",
+  "provider": "Microsoft",
+  "name": "MB-800",
+  "questions": 131,
+  "skipped": 126
+ },
+ {
+  "slug": "microsoft-mb-820",
+  "provider": "Microsoft",
+  "name": "MB-820",
+  "questions": 33,
+  "skipped": 42
+ },
+ {
+  "slug": "microsoft-mb-901",
+  "provider": "Microsoft",
+  "name": "MB-901",
+  "questions": 47,
+  "skipped": 32
+ },
+ {
+  "slug": "microsoft-mb-910",
+  "provider": "Microsoft",
+  "name": "MB-910",
+  "questions": 71,
+  "skipped": 110
+ },
+ {
+  "slug": "microsoft-mb-920",
+  "provider": "Microsoft",
+  "name": "MB-920",
+  "questions": 37,
+  "skipped": 63
+ },
+ {
+  "slug": "microsoft-mb2-716",
+  "provider": "Microsoft",
+  "name": "MB2-716",
+  "questions": 100,
+  "skipped": 0
+ },
+ {
+  "slug": "microsoft-md-100",
+  "provider": "Microsoft",
+  "name": "MD-100",
+  "questions": 244,
+  "skipped": 154
+ },
+ {
+  "slug": "microsoft-md-101",
+  "provider": "Microsoft",
+  "name": "MD-101",
+  "questions": 264,
+  "skipped": 150
+ },
+ {
+  "slug": "microsoft-md-102",
+  "provider": "Microsoft",
+  "name": "MD-102",
+  "title": "Endpoint Administrator",
+  "questions": 206,
+  "skipped": 163
+ },
+ {
+  "slug": "microsoft-ms-100",
+  "provider": "Microsoft",
+  "name": "MS-100",
+  "questions": 279,
+  "skipped": 147
+ },
+ {
+  "slug": "microsoft-ms-101",
+  "provider": "Microsoft",
+  "name": "MS-101",
+  "questions": 281,
+  "skipped": 168
+ },
+ {
+  "slug": "microsoft-ms-102",
+  "provider": "Microsoft",
+  "name": "MS-102",
+  "title": "Microsoft 365 Administrator",
+  "questions": 219,
+  "skipped": 158
+ },
+ {
+  "slug": "microsoft-ms-200",
+  "provider": "Microsoft",
+  "name": "MS-200",
+  "questions": 27,
+  "skipped": 25
+ },
+ {
+  "slug": "microsoft-ms-201",
+  "provider": "Microsoft",
+  "name": "MS-201",
+  "questions": 44,
+  "skipped": 44
+ },
+ {
+  "slug": "microsoft-ms-203",
+  "provider": "Microsoft",
+  "name": "MS-203",
+  "questions": 233,
+  "skipped": 159
+ },
+ {
+  "slug": "microsoft-ms-220",
+  "provider": "Microsoft",
+  "name": "MS-220",
+  "questions": 45,
+  "skipped": 35
+ },
+ {
+  "slug": "microsoft-ms-300",
+  "provider": "Microsoft",
+  "name": "MS-300",
+  "questions": 56,
+  "skipped": 19
+ },
+ {
+  "slug": "microsoft-ms-301",
+  "provider": "Microsoft",
+  "name": "MS-301",
+  "questions": 37,
+  "skipped": 13
+ },
+ {
+  "slug": "microsoft-ms-500",
+  "provider": "Microsoft",
+  "name": "MS-500",
+  "questions": 201,
+  "skipped": 143
+ },
+ {
+  "slug": "microsoft-ms-600",
+  "provider": "Microsoft",
+  "name": "MS-600",
+  "questions": 77,
+  "skipped": 48
+ },
+ {
+  "slug": "microsoft-ms-700",
+  "provider": "Microsoft",
+  "name": "MS-700",
+  "questions": 273,
+  "skipped": 144
+ },
+ {
+  "slug": "microsoft-ms-720",
+  "provider": "Microsoft",
+  "name": "MS-720",
+  "questions": 84,
+  "skipped": 27
+ },
+ {
+  "slug": "microsoft-ms-721",
+  "provider": "Microsoft",
+  "name": "MS-721",
+  "questions": 129,
+  "skipped": 62
+ },
+ {
+  "slug": "microsoft-ms-740",
+  "provider": "Microsoft",
+  "name": "MS-740",
+  "questions": 43,
+  "skipped": 19
+ },
+ {
+  "slug": "microsoft-ms-900",
+  "provider": "Microsoft",
+  "name": "MS-900",
+  "title": "Microsoft 365 Fundamentals",
+  "questions": 210,
+  "skipped": 253
+ },
+ {
+  "slug": "microsoft-pl-100",
+  "provider": "Microsoft",
+  "name": "PL-100",
+  "questions": 200,
+  "skipped": 139
+ },
+ {
+  "slug": "microsoft-pl-200",
+  "provider": "Microsoft",
+  "name": "PL-200",
+  "questions": 163,
+  "skipped": 133
+ },
+ {
+  "slug": "microsoft-pl-300",
+  "provider": "Microsoft",
+  "name": "PL-300",
+  "title": "Power BI Data Analyst",
+  "questions": 217,
+  "skipped": 117
+ },
+ {
+  "slug": "microsoft-pl-400",
+  "provider": "Microsoft",
+  "name": "PL-400",
+  "questions": 196,
+  "skipped": 186
+ },
+ {
+  "slug": "microsoft-pl-500",
+  "provider": "Microsoft",
+  "name": "PL-500",
+  "questions": 79,
+  "skipped": 82
+ },
+ {
+  "slug": "microsoft-pl-600",
+  "provider": "Microsoft",
+  "name": "PL-600",
+  "questions": 125,
+  "skipped": 112
+ },
+ {
+  "slug": "microsoft-pl-900",
+  "provider": "Microsoft",
+  "name": "PL-900",
+  "title": "Power Platform Fundamentals",
+  "questions": 126,
+  "skipped": 161
+ },
+ {
+  "slug": "microsoft-sc-100",
+  "provider": "Microsoft",
+  "name": "SC-100",
+  "title": "Cybersecurity Architect",
+  "questions": 167,
+  "skipped": 80
+ },
+ {
+  "slug": "microsoft-sc-200",
+  "provider": "Microsoft",
+  "name": "SC-200",
+  "title": "Security Operations Analyst",
+  "questions": 217,
+  "skipped": 154
+ },
+ {
+  "slug": "microsoft-sc-300",
+  "provider": "Microsoft",
+  "name": "SC-300",
+  "title": "Identity and Access Administrator",
+  "questions": 247,
+  "skipped": 136
+ },
+ {
+  "slug": "microsoft-sc-400",
+  "provider": "Microsoft",
+  "name": "SC-400",
+  "questions": 197,
+  "skipped": 140
+ },
+ {
+  "slug": "microsoft-sc-900",
+  "provider": "Microsoft",
+  "name": "SC-900",
+  "title": "Security, Compliance and Identity Fundamentals",
+  "questions": 93,
+  "skipped": 126
+ },
+ {
+  "slug": "oracle-1z0-061",
+  "provider": "Oracle",
+  "name": "1z0-061",
+  "questions": 81,
+  "skipped": 5
+ },
+ {
+  "slug": "oracle-1z0-062",
+  "provider": "Oracle",
+  "name": "1z0-062",
+  "questions": 281,
+  "skipped": 1
+ },
+ {
+  "slug": "oracle-1z0-063",
+  "provider": "Oracle",
+  "name": "1z0-063",
+  "questions": 210,
+  "skipped": 2
+ },
+ {
+  "slug": "oracle-1z0-066",
+  "provider": "Oracle",
+  "name": "1z0-066",
+  "questions": 101,
+  "skipped": 1
+ },
+ {
+  "slug": "oracle-1z0-067",
+  "provider": "Oracle",
+  "name": "1z0-067",
+  "questions": 53,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-068",
+  "provider": "Oracle",
+  "name": "1z0-068",
+  "questions": 62,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-071",
+  "provider": "Oracle",
+  "name": "1z0-071",
+  "questions": 240,
+  "skipped": 27
+ },
+ {
+  "slug": "oracle-1z0-078",
+  "provider": "Oracle",
+  "name": "1z0-078",
+  "questions": 73,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-082",
+  "provider": "Oracle",
+  "name": "1z0-082",
+  "questions": 169,
+  "skipped": 3
+ },
+ {
+  "slug": "oracle-1z0-083",
+  "provider": "Oracle",
+  "name": "1z0-083",
+  "questions": 180,
+  "skipped": 1
+ },
+ {
+  "slug": "oracle-1z0-1005",
+  "provider": "Oracle",
+  "name": "1z0-1005",
+  "questions": 70,
+  "skipped": 1
+ },
+ {
+  "slug": "oracle-1z0-1067-21",
+  "provider": "Oracle",
+  "name": "1z0-1067-21",
+  "questions": 55,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-1072-20",
+  "provider": "Oracle",
+  "name": "1z0-1072-20",
+  "questions": 60,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-1072-22",
+  "provider": "Oracle",
+  "name": "1z0-1072-22",
+  "questions": 54,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-1072-23",
+  "provider": "Oracle",
+  "name": "1z0-1072-23",
+  "questions": 57,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-1080-20",
+  "provider": "Oracle",
+  "name": "1z0-1080-20",
+  "questions": 59,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-1084-20",
+  "provider": "Oracle",
+  "name": "1z0-1084-20",
+  "questions": 60,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-1085-20",
+  "provider": "Oracle",
+  "name": "1z0-1085-20",
+  "questions": 60,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-133",
+  "provider": "Oracle",
+  "name": "1z0-133",
+  "questions": 73,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-144",
+  "provider": "Oracle",
+  "name": "1z0-144",
+  "questions": 76,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-148",
+  "provider": "Oracle",
+  "name": "1z0-148",
+  "questions": 74,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-149",
+  "provider": "Oracle",
+  "name": "1z0-149",
+  "questions": 48,
+  "skipped": 11
+ },
+ {
+  "slug": "oracle-1z0-347",
+  "provider": "Oracle",
+  "name": "1z0-347",
+  "questions": 63,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-404",
+  "provider": "Oracle",
+  "name": "1z0-404",
+  "questions": 61,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-434",
+  "provider": "Oracle",
+  "name": "1z0-434",
+  "questions": 57,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-447",
+  "provider": "Oracle",
+  "name": "1z0-447",
+  "questions": 54,
+  "skipped": 2
+ },
+ {
+  "slug": "oracle-1z0-750",
+  "provider": "Oracle",
+  "name": "1z0-750",
+  "questions": 70,
+  "skipped": 1
+ },
+ {
+  "slug": "oracle-1z0-808",
+  "provider": "Oracle",
+  "name": "1z0-808",
+  "questions": 196,
+  "skipped": 38
+ },
+ {
+  "slug": "oracle-1z0-809",
+  "provider": "Oracle",
+  "name": "1z0-809",
+  "questions": 239,
+  "skipped": 9
+ },
+ {
+  "slug": "oracle-1z0-811",
+  "provider": "Oracle",
+  "name": "1z0-811",
+  "questions": 66,
+  "skipped": 3
+ },
+ {
+  "slug": "oracle-1z0-819",
+  "provider": "Oracle",
+  "name": "1z0-819",
+  "questions": 191,
+  "skipped": 22
+ },
+ {
+  "slug": "oracle-1z0-829",
+  "provider": "Oracle",
+  "name": "1z0-829",
+  "questions": 48,
+  "skipped": 2
+ },
+ {
+  "slug": "oracle-1z0-900",
+  "provider": "Oracle",
+  "name": "1z0-900",
+  "questions": 63,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-908",
+  "provider": "Oracle",
+  "name": "1z0-908",
+  "questions": 140,
+  "skipped": 2
+ },
+ {
+  "slug": "oracle-1z0-931",
+  "provider": "Oracle",
+  "name": "1z0-931",
+  "questions": 60,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-931-20",
+  "provider": "Oracle",
+  "name": "1z0-931-20",
+  "questions": 60,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-932",
+  "provider": "Oracle",
+  "name": "1z0-932",
+  "questions": 158,
+  "skipped": 1
+ },
+ {
+  "slug": "oracle-1z0-961",
+  "provider": "Oracle",
+  "name": "1z0-961",
+  "questions": 64,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-962",
+  "provider": "Oracle",
+  "name": "1z0-962",
+  "questions": 70,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-963",
+  "provider": "Oracle",
+  "name": "1z0-963",
+  "questions": 65,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-997-20",
+  "provider": "Oracle",
+  "name": "1z0-997-20",
+  "questions": 50,
+  "skipped": 0
+ },
+ {
+  "slug": "oracle-1z0-997-22",
+  "provider": "Oracle",
+  "name": "1z0-997-22",
+  "questions": 51,
+  "skipped": 1
+ },
+ {
+  "slug": "palo-alto-networks-pccet",
+  "provider": "Palo Alto Networks",
+  "name": "PCCET",
+  "questions": 143,
+  "skipped": 11
+ },
+ {
+  "slug": "palo-alto-networks-pccse",
+  "provider": "Palo Alto Networks",
+  "name": "PCCSE",
+  "questions": 231,
+  "skipped": 16
+ },
+ {
+  "slug": "palo-alto-networks-pcdra",
+  "provider": "Palo Alto Networks",
+  "name": "PCDRA",
+  "questions": 94,
+  "skipped": 0
+ },
+ {
+  "slug": "palo-alto-networks-pcnsa",
+  "provider": "Palo Alto Networks",
+  "name": "PCNSA",
+  "questions": 398,
+  "skipped": 16
+ },
+ {
+  "slug": "palo-alto-networks-pcnse",
+  "provider": "Palo Alto Networks",
+  "name": "PCNSE",
+  "questions": 603,
+  "skipped": 16
+ },
+ {
+  "slug": "palo-alto-networks-pcsae",
+  "provider": "Palo Alto Networks",
+  "name": "PCSAE",
+  "questions": 137,
+  "skipped": 3
+ },
+ {
+  "slug": "palo-alto-networks-pcsfe",
+  "provider": "Palo Alto Networks",
+  "name": "PCSFE",
+  "questions": 101,
+  "skipped": 0
+ },
+ {
+  "slug": "palo-alto-networks-pse-strata",
+  "provider": "Palo Alto Networks",
+  "name": "PSE Strata",
+  "questions": 112,
+  "skipped": 4
+ },
+ {
+  "slug": "palo-alto-networks-pse-prisma-cloud",
+  "provider": "Palo Alto Networks",
+  "name": "PSE-Prisma Cloud",
+  "questions": 64,
+  "skipped": 1
+ },
+ {
+  "slug": "palo-alto-networks-pse-sase",
+  "provider": "Palo Alto Networks",
+  "name": "PSE-SASE",
+  "questions": 79,
+  "skipped": 3
+ },
+ {
+  "slug": "pmi-capm",
+  "provider": "PMI",
+  "name": "CAPM",
+  "questions": 367,
+  "skipped": 7
+ },
+ {
+  "slug": "pmi-pgmp",
+  "provider": "PMI",
+  "name": "PgMP",
+  "questions": 311,
+  "skipped": 0
+ },
+ {
+  "slug": "pmi-pmi-acp",
+  "provider": "PMI",
+  "name": "PMI-ACP",
+  "questions": 322,
+  "skipped": 0
+ },
+ {
+  "slug": "pmi-pmi-pba",
+  "provider": "PMI",
+  "name": "PMI-PBA",
+  "questions": 156,
+  "skipped": 0
+ },
+ {
+  "slug": "pmi-pmi-rmp",
+  "provider": "PMI",
+  "name": "PMI-RMP",
+  "questions": 174,
+  "skipped": 0
+ },
+ {
+  "slug": "pmi-pmi-sp",
+  "provider": "PMI",
+  "name": "PMI-SP",
+  "questions": 70,
+  "skipped": 0
+ },
+ {
+  "slug": "pmi-pmp",
+  "provider": "PMI",
+  "name": "PMP",
+  "questions": 980,
+  "skipped": 20
+ },
+ {
+  "slug": "prince2-prince2-agile-foundation",
+  "provider": "PRINCE2",
+  "name": "PRINCE2 Agile Foundation",
+  "questions": 53,
+  "skipped": 0
+ },
+ {
+  "slug": "prince2-prince2-foundation",
+  "provider": "PRINCE2",
+  "name": "PRINCE2-Foundation",
+  "questions": 336,
+  "skipped": 0
+ },
+ {
+  "slug": "prince2-prince2-practitioner",
+  "provider": "PRINCE2",
+  "name": "PRINCE2-Practitioner",
+  "questions": 328,
+  "skipped": 65
+ },
+ {
+  "slug": "python-institute-pcap",
+  "provider": "Python Institute",
+  "name": "PCAP",
+  "questions": 134,
+  "skipped": 7
+ },
+ {
+  "slug": "python-institute-pcap-31-03",
+  "provider": "Python Institute",
+  "name": "PCAP-31-03",
+  "questions": 88,
+  "skipped": 2
+ },
+ {
+  "slug": "python-institute-pcep-30-02",
+  "provider": "Python Institute",
+  "name": "PCEP-30-02",
+  "questions": 316,
+  "skipped": 14
+ },
+ {
+  "slug": "salesforce-adm-201",
+  "provider": "Salesforce",
+  "name": "ADM-201",
+  "title": "Administrator",
+  "questions": 594,
+  "skipped": 11
+ },
+ {
+  "slug": "salesforce-certified-advanced-administrator",
+  "provider": "Salesforce",
+  "name": "Certified Advanced Administrator",
+  "questions": 194,
+  "skipped": 1
+ },
+ {
+  "slug": "salesforce-certified-ai-associate",
+  "provider": "Salesforce",
+  "name": "Certified AI Associate",
+  "questions": 78,
+  "skipped": 0
+ },
+ {
+  "slug": "salesforce-certified-business-analyst",
+  "provider": "Salesforce",
+  "name": "Certified Business Analyst",
+  "questions": 110,
+  "skipped": 0
+ },
+ {
+  "slug": "salesforce-certified-cpq-specialist",
+  "provider": "Salesforce",
+  "name": "Certified CPQ Specialist",
+  "questions": 240,
+  "skipped": 0
+ },
+ {
+  "slug": "salesforce-certified-data-architect",
+  "provider": "Salesforce",
+  "name": "Certified Data Architect",
+  "questions": 83,
+  "skipped": 0
+ },
+ {
+  "slug": "salesforce-certified-data-cloud-consultant",
+  "provider": "Salesforce",
+  "name": "Certified Data Cloud Consultant",
+  "questions": 68,
+  "skipped": 0
+ },
+ {
+  "slug": "salesforce-certified-experience-cloud-consultant",
+  "provider": "Salesforce",
+  "name": "Certified Experience Cloud Consultant",
+  "questions": 115,
+  "skipped": 0
+ },
+ {
+  "slug": "salesforce-certified-integration-architect",
+  "provider": "Salesforce",
+  "name": "Certified Integration Architect",
+  "questions": 75,
+  "skipped": 1
+ },
+ {
+  "slug": "salesforce-certified-marketing-cloud-administrator",
+  "provider": "Salesforce",
+  "name": "Certified Marketing Cloud Administrator",
+  "questions": 58,
+  "skipped": 0
+ },
+ {
+  "slug": "salesforce-certified-marketing-cloud-consultant",
+  "provider": "Salesforce",
+  "name": "Certified Marketing Cloud Consultant",
+  "questions": 99,
+  "skipped": 1
+ },
+ {
+  "slug": "salesforce-certified-marketing-cloud-email-specialist",
+  "provider": "Salesforce",
+  "name": "Certified Marketing Cloud Email Specialist",
+  "questions": 133,
+  "skipped": 0
+ },
+ {
+  "slug": "salesforce-certified-omnistudio-developer",
+  "provider": "Salesforce",
+  "name": "Certified OmniStudio Developer",
+  "questions": 72,
+  "skipped": 5
+ },
+ {
+  "slug": "salesforce-certified-platform-app-builder",
+  "provider": "Salesforce",
+  "name": "Certified Platform App Builder",
+  "questions": 466,
+  "skipped": 6
+ },
+ {
+  "slug": "salesforce-certified-platform-developer-ii",
+  "provider": "Salesforce",
+  "name": "Certified Platform Developer II",
+  "questions": 269,
+  "skipped": 12
+ },
+ {
+  "slug": "salesforce-certified-sales-cloud-consultant",
+  "provider": "Salesforce",
+  "name": "Certified Sales Cloud Consultant",
+  "questions": 218,
+  "skipped": 1
+ },
+ {
+  "slug": "salesforce-certified-service-cloud-consultant",
+  "provider": "Salesforce",
+  "name": "Certified Service Cloud Consultant",
+  "questions": 72,
+  "skipped": 0
+ },
+ {
+  "slug": "salesforce-certified-sharing-and-visibility-architect",
+  "provider": "Salesforce",
+  "name": "Certified Sharing and Visibility Architect",
+  "questions": 52,
+  "skipped": 0
+ },
+ {
+  "slug": "salesforce-certified-tableau-crm-and-einstein-discovery-consultant",
+  "provider": "Salesforce",
+  "name": "Certified Tableau CRM and Einstein Discovery Consultant",
+  "questions": 96,
+  "skipped": 2
+ },
+ {
+  "slug": "salesforce-crt-450",
+  "provider": "Salesforce",
+  "name": "CRT-450",
+  "title": "Platform Developer I",
+  "questions": 282,
+  "skipped": 11
+ },
+ {
+  "slug": "scrum-psm-i",
+  "provider": "Scrum.org",
+  "name": "PSM I",
+  "questions": 180,
+  "skipped": 0
+ },
+ {
+  "slug": "scrum-psm-ii",
+  "provider": "Scrum.org",
+  "name": "PSM II",
+  "questions": 192,
+  "skipped": 0
+ },
+ {
+  "slug": "servicenow-cad",
+  "provider": "ServiceNow",
+  "name": "CAD",
+  "questions": 146,
+  "skipped": 0
+ },
+ {
+  "slug": "servicenow-cas-pa",
+  "provider": "ServiceNow",
+  "name": "CAS-PA",
+  "questions": 79,
+  "skipped": 0
+ },
+ {
+  "slug": "servicenow-cis-csm",
+  "provider": "ServiceNow",
+  "name": "CIS-CSM",
+  "questions": 238,
+  "skipped": 2
+ },
+ {
+  "slug": "servicenow-cis-discovery",
+  "provider": "ServiceNow",
+  "name": "CIS-Discovery",
+  "questions": 103,
+  "skipped": 1
+ },
+ {
+  "slug": "servicenow-cis-em",
+  "provider": "ServiceNow",
+  "name": "CIS-EM",
+  "questions": 107,
+  "skipped": 2
+ },
+ {
+  "slug": "servicenow-cis-ham",
+  "provider": "ServiceNow",
+  "name": "CIS-HAM",
+  "questions": 179,
+  "skipped": 1
+ },
+ {
+  "slug": "servicenow-cis-hr",
+  "provider": "ServiceNow",
+  "name": "CIS-HR",
+  "questions": 169,
+  "skipped": 0
+ },
+ {
+  "slug": "servicenow-cis-itsm",
+  "provider": "ServiceNow",
+  "name": "CIS-ITSM",
+  "questions": 204,
+  "skipped": 1
+ },
+ {
+  "slug": "servicenow-cis-ppm",
+  "provider": "ServiceNow",
+  "name": "CIS-PPM",
+  "questions": 164,
+  "skipped": 2
+ },
+ {
+  "slug": "servicenow-cis-rc",
+  "provider": "ServiceNow",
+  "name": "CIS-RC",
+  "questions": 156,
+  "skipped": 4
+ },
+ {
+  "slug": "servicenow-cis-sam",
+  "provider": "ServiceNow",
+  "name": "CIS-SAM",
+  "questions": 185,
+  "skipped": 5
+ },
+ {
+  "slug": "servicenow-cis-sir",
+  "provider": "ServiceNow",
+  "name": "CIS-SIR",
+  "questions": 117,
+  "skipped": 0
+ },
+ {
+  "slug": "servicenow-cis-vrm",
+  "provider": "ServiceNow",
+  "name": "CIS-VRM",
+  "questions": 59,
+  "skipped": 0
+ },
+ {
+  "slug": "servicenow-csa",
+  "provider": "ServiceNow",
+  "name": "CSA",
+  "questions": 364,
+  "skipped": 4
+ },
+ {
+  "slug": "snowflake-snowpro-advanced-architect",
+  "provider": "Snowflake",
+  "name": "SnowPro Advanced Architect",
+  "questions": 106,
+  "skipped": 3
+ },
+ {
+  "slug": "snowflake-snowpro-advanced-data-engineer",
+  "provider": "Snowflake",
+  "name": "SnowPro Advanced Data Engineer",
+  "questions": 62,
+  "skipped": 3
+ },
+ {
+  "slug": "snowflake-snowpro-core",
+  "provider": "Snowflake",
+  "name": "SnowPro Core",
+  "questions": 1246,
+  "skipped": 13
+ },
+ {
+  "slug": "snowflake-snowpro-core-recertification",
+  "provider": "Snowflake",
+  "name": "SnowPro Core Recertification",
+  "questions": 51,
+  "skipped": 1
+ },
+ {
+  "slug": "splunk-splk-1001",
+  "provider": "Splunk",
+  "name": "SPLK-1001",
+  "questions": 206,
+  "skipped": 1
+ },
+ {
+  "slug": "splunk-splk-1002",
+  "provider": "Splunk",
+  "name": "SPLK-1002",
+  "questions": 180,
+  "skipped": 0
+ },
+ {
+  "slug": "splunk-splk-1003",
+  "provider": "Splunk",
+  "name": "SPLK-1003",
+  "questions": 167,
+  "skipped": 2
+ },
+ {
+  "slug": "splunk-splk-1004",
+  "provider": "Splunk",
+  "name": "SPLK-1004",
+  "questions": 63,
+  "skipped": 0
+ },
+ {
+  "slug": "splunk-splk-2001",
+  "provider": "Splunk",
+  "name": "SPLK-2001",
+  "questions": 70,
+  "skipped": 0
+ },
+ {
+  "slug": "splunk-splk-2002",
+  "provider": "Splunk",
+  "name": "SPLK-2002",
+  "questions": 90,
+  "skipped": 0
+ },
+ {
+  "slug": "splunk-splk-3001",
+  "provider": "Splunk",
+  "name": "SPLK-3001",
+  "questions": 98,
+  "skipped": 0
+ },
+ {
+  "slug": "splunk-splk-3002",
+  "provider": "Splunk",
+  "name": "SPLK-3002",
+  "questions": 53,
+  "skipped": 0
+ },
+ {
+  "slug": "splunk-splk-3003",
+  "provider": "Splunk",
+  "name": "SPLK-3003",
+  "questions": 81,
+  "skipped": 4
+ },
+ {
+  "slug": "splunk-splk-5001",
+  "provider": "Splunk",
+  "name": "SPLK-5001",
+  "questions": 66,
+  "skipped": 0
+ },
+ {
+  "slug": "tableau-tda-c01",
+  "provider": "Tableau",
+  "name": "TDA-C01",
+  "questions": 92,
+  "skipped": 26
+ },
+ {
+  "slug": "tableau-tds-c01",
+  "provider": "Tableau",
+  "name": "TDS-C01",
+  "questions": 118,
+  "skipped": 0
+ },
+ {
+  "slug": "the-open-group-og0-091",
+  "provider": "The Open Group",
+  "name": "OG0-091",
+  "questions": 284,
+  "skipped": 0
+ },
+ {
+  "slug": "the-open-group-og0-092",
+  "provider": "The Open Group",
+  "name": "OG0-092",
+  "questions": 74,
+  "skipped": 0
+ },
+ {
+  "slug": "the-open-group-og0-093",
+  "provider": "The Open Group",
+  "name": "OG0-093",
+  "questions": 364,
+  "skipped": 0
+ },
+ {
+  "slug": "the-open-group-ogea-101",
+  "provider": "The Open Group",
+  "name": "OGEA-101",
+  "questions": 50,
+  "skipped": 0
+ },
+ {
+  "slug": "the-open-group-ogea-103",
+  "provider": "The Open Group",
+  "name": "OGEA-103",
+  "questions": 96,
+  "skipped": 0
+ },
+ {
+  "slug": "uipath-uiadpv1",
+  "provider": "UiPath",
+  "name": "UiADPv1",
+  "questions": 137,
+  "skipped": 10
+ },
+ {
+  "slug": "uipath-uiard",
+  "provider": "UiPath",
+  "name": "UiARD",
+  "questions": 208,
+  "skipped": 22
+ },
+ {
+  "slug": "uipath-uirpa",
+  "provider": "UiPath",
+  "name": "UiRPA",
+  "questions": 58,
+  "skipped": 5
+ },
+ {
+  "slug": "uipath-uisaiv1",
+  "provider": "UiPath",
+  "name": "UiSAIv1",
+  "questions": 114,
+  "skipped": 7
+ },
+ {
+  "slug": "vmware-1v0-2120",
+  "provider": "VMware",
+  "name": "1V0-21.20",
+  "questions": 99,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-1v0-601",
+  "provider": "VMware",
+  "name": "1V0-601",
+  "questions": 50,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-0119",
+  "provider": "VMware",
+  "name": "2V0-01.19",
+  "questions": 65,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-2119",
+  "provider": "VMware",
+  "name": "2V0-21.19",
+  "questions": 123,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-2119-pse",
+  "provider": "VMware",
+  "name": "2V0-21.19 PSE",
+  "questions": 77,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-2119d",
+  "provider": "VMware",
+  "name": "2V0-21.19D",
+  "questions": 90,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-2120",
+  "provider": "VMware",
+  "name": "2V0-21.20",
+  "questions": 107,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-2123",
+  "provider": "VMware",
+  "name": "2V0-21.23",
+  "questions": 110,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-3119",
+  "provider": "VMware",
+  "name": "2V0-31.19",
+  "questions": 73,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-3120",
+  "provider": "VMware",
+  "name": "2V0-31.20",
+  "questions": 86,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-3121",
+  "provider": "VMware",
+  "name": "2V0-31.21",
+  "questions": 87,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-3322",
+  "provider": "VMware",
+  "name": "2V0-33.22",
+  "questions": 84,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-4119",
+  "provider": "VMware",
+  "name": "2V0-41.19",
+  "questions": 89,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-4120",
+  "provider": "VMware",
+  "name": "2V0-41.20",
+  "questions": 92,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-4123",
+  "provider": "VMware",
+  "name": "2V0-41.23",
+  "questions": 100,
+  "skipped": 5
+ },
+ {
+  "slug": "vmware-2v0-4124",
+  "provider": "VMware",
+  "name": "2V0-41.24",
+  "questions": 81,
+  "skipped": 2
+ },
+ {
+  "slug": "vmware-2v0-5119",
+  "provider": "VMware",
+  "name": "2V0-51.19",
+  "questions": 64,
+  "skipped": 1
+ },
+ {
+  "slug": "vmware-2v0-5121",
+  "provider": "VMware",
+  "name": "2V0-51.21",
+  "questions": 83,
+  "skipped": 11
+ },
+ {
+  "slug": "vmware-2v0-602",
+  "provider": "VMware",
+  "name": "2V0-602",
+  "questions": 89,
+  "skipped": 8
+ },
+ {
+  "slug": "vmware-2v0-6119",
+  "provider": "VMware",
+  "name": "2V0-61.19",
+  "questions": 56,
+  "skipped": 3
+ },
+ {
+  "slug": "vmware-2v0-6120",
+  "provider": "VMware",
+  "name": "2V0-61.20",
+  "questions": 55,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-6221",
+  "provider": "VMware",
+  "name": "2V0-62.21",
+  "questions": 86,
+  "skipped": 1
+ },
+ {
+  "slug": "vmware-2v0-642",
+  "provider": "VMware",
+  "name": "2V0-642",
+  "questions": 69,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-7123",
+  "provider": "VMware",
+  "name": "2V0-71.23",
+  "questions": 67,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-2v0-7222",
+  "provider": "VMware",
+  "name": "2V0-72.22",
+  "questions": 77,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-3v0-2121",
+  "provider": "VMware",
+  "name": "3V0-21.21",
+  "questions": 89,
+  "skipped": 1
+ },
+ {
+  "slug": "vmware-3v0-2123",
+  "provider": "VMware",
+  "name": "3V0-21.23",
+  "questions": 91,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-3v0-3221",
+  "provider": "VMware",
+  "name": "3V0-32.21",
+  "questions": 58,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-3v0-4220",
+  "provider": "VMware",
+  "name": "3V0-42.20",
+  "questions": 57,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-3v0-624",
+  "provider": "VMware",
+  "name": "3V0-624",
+  "questions": 44,
+  "skipped": 16
+ },
+ {
+  "slug": "vmware-3v0-752",
+  "provider": "VMware",
+  "name": "3V0-752",
+  "questions": 73,
+  "skipped": 4
+ },
+ {
+  "slug": "vmware-5v0-1121",
+  "provider": "VMware",
+  "name": "5V0-11.21",
+  "questions": 60,
+  "skipped": 5
+ },
+ {
+  "slug": "vmware-5v0-2119",
+  "provider": "VMware",
+  "name": "5V0-21.19",
+  "questions": 100,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-5v0-2120",
+  "provider": "VMware",
+  "name": "5V0-21.20",
+  "questions": 53,
+  "skipped": 1
+ },
+ {
+  "slug": "vmware-5v0-2121",
+  "provider": "VMware",
+  "name": "5V0-21.21",
+  "questions": 94,
+  "skipped": 1
+ },
+ {
+  "slug": "vmware-5v0-2221",
+  "provider": "VMware",
+  "name": "5V0-22.21",
+  "questions": 76,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-5v0-2223",
+  "provider": "VMware",
+  "name": "5V0-22.23",
+  "questions": 75,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-5v0-2320",
+  "provider": "VMware",
+  "name": "5V0-23.20",
+  "questions": 122,
+  "skipped": 1
+ },
+ {
+  "slug": "vmware-5v0-3120",
+  "provider": "VMware",
+  "name": "5V0-31.20",
+  "questions": 68,
+  "skipped": 1
+ },
+ {
+  "slug": "vmware-5v0-3122",
+  "provider": "VMware",
+  "name": "5V0-31.22",
+  "questions": 128,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-5v0-3521",
+  "provider": "VMware",
+  "name": "5V0-35.21",
+  "questions": 91,
+  "skipped": 0
+ },
+ {
+  "slug": "vmware-5v0-6119",
+  "provider": "VMware",
+  "name": "5V0-61.19",
+  "questions": 50,
+  "skipped": 0
+ }
+]
